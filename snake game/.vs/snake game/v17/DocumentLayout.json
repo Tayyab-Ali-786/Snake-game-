@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\2nd semester OBJECT ORIENTED PROGRAMMING\\snake game\\snake game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AF01000-4E24-4C39-B9B5-07B783DC7467}|snake game.vcxproj|E:\\2nd semester OBJECT ORIENTED PROGRAMMING\\snake game\\snake game\\game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{8AF01000-4E24-4C39-B9B5-07B783DC7467}|snake game.vcxproj|solutionrelative:game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 412,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "game.cpp",
+              "DocumentMoniker": "E:\\2nd semester OBJECT ORIENTED PROGRAMMING\\snake game\\snake game\\game.cpp",
+              "RelativeDocumentMoniker": "game.cpp",
+              "ToolTip": "E:\\2nd semester OBJECT ORIENTED PROGRAMMING\\snake game\\snake game\\game.cpp",
+              "RelativeToolTip": "game.cpp",
+              "ViewState": "AgIAALQAAAAAAAAAAAAkwNUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-04-12T17:30:26.977Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 155,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
